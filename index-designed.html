@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruchitra Kumaresan — UX/UI Designer & Frontend Developer</title>
+<style>
+  :root{
+    --ink:#14131a; --muted:#6b6878; --bg:#faf9fc; --card:#ffffff;
+    --accent:#6c4cf1; --accent2:#ff7a93; --accent3:#ffb84d;
+    --radius:20px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  /* Nav */
+  nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+  .logo{font-weight:800;font-size:1.15rem;letter-spacing:-.3px}
+  .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:26px;list-style:none}
+  nav a{color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:600}
+  nav a:hover{color:var(--accent)}
+  /* Hero */
+  .hero{padding:64px 0 40px}
+  .pill{display:inline-block;background:#efeafd;color:var(--accent);font-weight:700;font-size:.8rem;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+  .pill i{font-style:normal;color:#0a7d3b}
+  h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.08;letter-spacing:-1.5px;font-weight:800}
+  h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{max-width:560px;color:var(--muted);font-size:1.12rem;margin:20px 0 28px}
+  .cta{display:inline-block;background:var(--ink);color:#fff;padding:13px 28px;border-radius:999px;text-decoration:none;font-weight:700;margin-right:10px}
+  .cta.ghost{background:transparent;color:var(--ink);border:2px solid #e3e0ee}
+  .cta:hover{opacity:.88}
+  .stats{display:flex;gap:36px;margin-top:44px;flex-wrap:wrap}
+  .stats div b{display:block;font-size:1.6rem;letter-spacing:-.5px}
+  .stats div span{color:var(--muted);font-size:.85rem}
+  /* Sections */
+  section{padding:44px 0}
+  .kicker{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:2.5px;text-transform:uppercase}
+  h2{font-size:1.9rem;letter-spacing:-.8px;margin:6px 0 10px}
+  .sub{color:var(--muted);max-width:620px;margin-bottom:26px}
+  /* Project cards */
+  .domain{font-size:.85rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin:26px 0 14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid #eeeaf8;border-radius:var(--radius);padding:24px;transition:transform .18s ease, box-shadow .18s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(108,76,241,.10)}
+  .thumb{height:86px;border-radius:14px;margin-bottom:16px;display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:800;font-size:.8rem;letter-spacing:1px}
+  .t1{background:linear-gradient(120deg,#6c4cf1,#9d7bff)}
+  .t2{background:linear-gradient(120deg,#ff7a93,#ffb84d)}
+  .t3{background:linear-gradient(120deg,#0ea5a4,#38bdf8)}
+  .t4{background:linear-gradient(120deg,#f59e0b,#ef4444)}
+  .t5{background:linear-gradient(120deg,#334155,#64748b)}
+  .t6{background:linear-gradient(120deg,#0f766e,#22c55e)}
+  .t7{background:linear-gradient(120deg,#7c3aed,#06b6d4)}
+  .card h3{font-size:1.08rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.93rem;margin-bottom:12px}
+  .tags span{display:inline-block;background:#f3f1fb;color:#574b90;font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:999px;margin:0 6px 6px 0}
+  /* Skills */
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .skillbox{background:var(--card);border:1px solid #eeeaf8;border-radius:var(--radius);padding:22px}
+  .skillbox h3{margin-bottom:10px;font-size:1rem}
+  .skillbox p{color:var(--muted);font-size:.93rem}
+  /* Contact */
+  .contact{background:var(--ink);color:#fff;border-radius:26px;padding:44px;text-align:center}
+  .contact h2{color:#fff}
+  .contact p{color:#bdb9cf;max-width:480px;margin:0 auto 24px}
+  .contact a.btn{display:inline-block;background:var(--accent);color:#fff;padding:13px 30px;border-radius:999px;text-decoration:none;font-weight:700;margin:0 5px 10px}
+  .contact a.btn.ghost{background:transparent;border:2px solid #3a3752;color:#fff}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 0 40px}
+  @media (max-width:560px){ nav ul{gap:16px} .contact{padding:32px 22px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav>
+    <div class="logo">Ruchitra<span>.</span>K</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <span class="pill"><i>●</i> Open to full-time &amp; internship roles</span>
+    <h1>Designing interfaces<br>that <span class="grad">feel right.</span></h1>
+    <p>I'm Ruchitra Kumaresan — a UX/UI designer &amp; frontend developer who bridges design and code to build accessible, user-centered web experiences.</p>
+    <a class="cta" href="#work">View my work</a>
+    <a class="cta ghost" href="#contact">Let's connect</a>
+    <div class="stats">
+      <div><b>+30%</b><span>Task success rate</span></div>
+      <div><b>−15%</b><span>Application load time</span></div>
+      <div><b>−25%</b><span>Bounce rate</span></div>
+      <div><b>~3 yrs</b><span>Design + frontend experience</span></div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="kicker">About</div>
+    <h2>Design-first, code-fluent.</h2>
+    <p class="sub">UX/UI-focused frontend developer with nearly 3 years of experience turning complex user journeys into intuitive, scalable products — from research and wireframes in Figma to production React and Angular. Currently pursuing an MS in Information Technology at St. Francis College, Brooklyn, and especially interested in AI-powered user experiences.</p>
+  </section>
+
+  <section id="work">
+    <div class="kicker">Selected Work</div>
+    <h2>Projects, by domain.</h2>
+
+    <div class="domain">Web &amp; Product</div>
+    <div class="grid">
+      <div class="card">
+        <div class="thumb t1">PRODUCTIVITY · AI</div>
+        <h3>TaskFlow Pro</h3>
+        <p>AI-powered task manager with smart prioritization, a real-time dashboard, and calendar scheduling.</p>
+        <div class="tags"><span>JavaScript</span><span>NLP</span><span>UI Design</span></div>
+      </div>
+      <div class="card">
+        <div class="thumb t2">E-COMMERCE · UX</div>
+        <h3>GiftGenie</h3>
+        <p>Gift recommendation site with occasion- and age-based filtering and personality quizzes.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      </div>
+      <div class="card">
+        <div class="thumb t3">ENTERTAINMENT · WEB APP</div>
+        <h3>MoodTunes</h3>
+        <p>Curates playlists from your mood — NLP matches songs to emotions, with listening links.</p>
+        <div class="tags"><span>JavaScript</span><span>NLP</span></div>
+      </div>
+    </div>
+
+    <div class="domain">Data &amp; Machine Learning</div>
+    <div class="grid">
+      <div class="card">
+        <div class="thumb t4">RECOMMENDATION · ML</div>
+        <h3>Product Recommendation System</h3>
+        <p>Personalized product recommendations using collaborative filtering and SVD.</p>
+        <div class="tags"><span>Python</span><span>ML</span><span>SVD</span></div>
+      </div>
+      <div class="card">
+        <div class="thumb t5">ANALYTICS · EV</div>
+        <h3>Motor Vehicle Analysis</h3>
+        <p>Analysis of EV vs. conventional vehicle production trends and technology shifts.</p>
+        <div class="tags"><span>Python</span><span>Data Analysis</span></div>
+      </div>
+    </div>
+
+    <div class="domain">Systems &amp; IoT</div>
+    <div class="grid">
+      <div class="card">
+        <div class="thumb t6">IOT · RESEARCH</div>
+        <h3>Water Quality Monitoring</h3>
+        <p>IoT system that monitors and filters water in real time — published research paper.</p>
+        <div class="tags"><span>IoT</span><span>AWS</span></div>
+      </div>
+      <div class="card">
+        <div class="thumb t7">3D · GRAPHICS</div>
+        <h3>Advanced Rendering Engine</h3>
+        <p>3D rendering with projective texturing for realistic shadows, reflections, and decals.</p>
+        <div class="tags"><span>OpenGL</span><span>C++</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="kicker">Skills</div>
+    <h2>The tools of my craft.</h2>
+    <div class="skills">
+      <div class="skillbox">
+        <h3>🎨 UX / UI Design</h3>
+        <p>Figma · UX Research · Wireframing · Prototyping · User Testing · Design Systems · Accessibility (WCAG)</p>
+      </div>
+      <div class="skillbox">
+        <h3>💻 Frontend Development</h3>
+        <p>React · Angular · TypeScript · JavaScript · HTML5 · CSS3 · Bootstrap · REST APIs · Responsive Design</p>
+      </div>
+      <div class="skillbox">
+        <h3>🛠 Tools &amp; Other</h3>
+        <p>Git / GitHub · Agile / Scrum · SQL (Microsoft SQL Server) · Python · Node.js</p>
+        <p style="margin-top:8px"><b>Certifications:</b> J.P. Morgan &amp; Skyscanner engineering simulations · SQL / TypeScript</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Let's build something together.</h2>
+      <p>Have a design challenge or a frontend project? I'd love to hear from you.</p>
+      <a class="btn" href="mailto:ruchitrak11@gmail.com">ruchitrak11@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/ruchitra-kumaresan-29372a19b/">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/ruchitra98">GitHub</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Ruchitra Kumaresan · Designed &amp; built with care</footer>
+</div>
+</body>
+</html>
